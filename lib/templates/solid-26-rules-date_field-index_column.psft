@@ -2,25 +2,30 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Solid Rules - Index Column - Date Field",
-  "savedAt": "2026-11-26T16:11:31.390Z",
+  "savedAt": "2026-11-29T16:30:13.329Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 5,
-    "savedAt": "2026-11-26T16:11:31.390Z",
+    "version": 13,
+    "savedAt": "2026-11-29T16:30:13.328Z",
     "page": {
-      "margins": {
+      "id": "page",
+      "type": "page",
+      "orientation": "portrait",
+      "margin": {
         "top": 10,
         "right": 5,
         "bottom": 15,
         "left": 5
-      }
+      },
+      "bleedMm": 0.5,
+      "canContainLayers": true
     },
     "layers": [
       {
         "id": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
         "name": "Horizontal Solid Rules",
         "visible": true,
-        "gaps": {
+        "margin": {
           "top": 0,
           "right": 0,
           "bottom": 0,
@@ -28,6 +33,8 @@
         },
         "horizontalAlign": "center",
         "verticalAlign": "bottom",
+        "offsetX": 0,
+        "offsetY": 0,
         "strokes": [
           {
             "thickness": 0.25,
@@ -39,6 +46,11 @@
             }
           }
         ],
+        "strokeAlignment": "middle",
+        "parentId": "page",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
         "type": "rows",
         "rows": 26,
         "rowHeightMm": 10,
@@ -47,13 +59,15 @@
         "showCheckboxes": false,
         "checkboxOffsetMm": 5,
         "checkboxSide": "start",
-        "checkboxColor": "#111318"
+        "checkboxColor": "#111318",
+        "checkboxBorderMm": 0.5,
+        "checkboxShape": "square"
       },
       {
         "id": "027dbd0c-a15e-4d39-b029-adffd2cbc32c",
         "name": "Index Column Divider",
         "visible": true,
-        "gaps": {
+        "margin": {
           "top": 11,
           "right": 0,
           "bottom": 0,
@@ -61,6 +75,8 @@
         },
         "horizontalAlign": "left",
         "verticalAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 0,
         "strokes": [
           {
             "thickness": 0.25,
@@ -82,6 +98,11 @@
             }
           }
         ],
+        "strokeAlignment": "middle",
+        "parentId": "page",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
         "type": "line",
         "orientation": "vertical",
         "span": true,
@@ -91,7 +112,7 @@
         "id": "5884e6cd-4897-4b52-b2da-b65cc3ccaf36",
         "name": "Top Thick Rule",
         "visible": true,
-        "gaps": {
+        "margin": {
           "top": 11,
           "right": 0,
           "bottom": 0,
@@ -99,6 +120,8 @@
         },
         "horizontalAlign": "center",
         "verticalAlign": "top",
+        "offsetX": 0,
+        "offsetY": 0,
         "strokes": [
           {
             "thickness": 0.75,
@@ -110,6 +133,11 @@
             }
           }
         ],
+        "strokeAlignment": "middle",
+        "parentId": "page",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
         "type": "line",
         "orientation": "horizontal",
         "span": true,
@@ -119,7 +147,7 @@
         "id": "e6ba5861-938c-4476-a7bc-f818d6890eb6",
         "name": "Date Field",
         "visible": true,
-        "gaps": {
+        "margin": {
           "top": 4,
           "right": 5,
           "bottom": 0,
@@ -127,12 +155,19 @@
         },
         "horizontalAlign": "right",
         "verticalAlign": "top",
+        "offsetX": 0,
+        "offsetY": 0,
         "strokes": [
           {
             "thickness": 0.5,
             "color": "#111318"
           }
         ],
+        "strokeAlignment": "middle",
+        "parentId": "page",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
         "type": "text",
         "text": "Date: ___/___/________",
         "fontFamily": "Verdana",
@@ -144,10 +179,9 @@
       },
       {
         "id": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
-        "type": "rectangle",
         "name": "Date Box",
         "visible": false,
-        "gaps": {
+        "margin": {
           "top": 0,
           "right": 0,
           "bottom": 0,
@@ -155,6 +189,8 @@
         },
         "horizontalAlign": "right",
         "verticalAlign": "top",
+        "offsetX": 0,
+        "offsetY": 0,
         "strokes": [
           {
             "thickness": 0.5,
@@ -166,6 +202,12 @@
             }
           }
         ],
+        "strokeAlignment": "middle",
+        "parentId": "page",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "type": "rectangle",
         "widthMm": 54,
         "heightMm": 10,
         "spanWidth": false,
@@ -178,7 +220,9 @@
           "bottomRight": 0,
           "bottomLeft": 0
         },
-        "fillColor": null
+        "fillColor": null,
+        "showBorder": true,
+        "fillInside": false
       }
     ],
     "patterns": [
