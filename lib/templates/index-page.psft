@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Index Page",
-  "savedAt": "2026-11-29T16:30:12.321Z",
+  "savedAt": "2026-12-01T04:31:26.911Z",
   "document": {
     "format": "pankti-stationary-foundry",
     "version": 14,
-    "savedAt": "2026-11-29T16:30:12.321Z",
+    "savedAt": "2026-12-01T04:31:26.911Z",
     "page": {
       "id": "page",
       "type": "page",
@@ -14,7 +14,7 @@
       "margin": {
         "top": 10,
         "right": 5,
-        "bottom": 15,
+        "bottom": 10,
         "left": 5
       },
       "bleedMm": 0.5,
@@ -46,6 +46,16 @@
             }
           }
         ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#7f7f7f",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
         "strokeAlignment": "middle",
         "parentId": "page",
         "reference": "margin",
@@ -66,17 +76,7 @@
         },
         "fillColor": null,
         "showBorder": true,
-        "fillInside": false,
-        "strokeDefaults": {
-          "thickness": 0.5,
-          "gap": 1,
-          "color": "#7f7f7f",
-          "pattern": {
-            "id": "solid",
-            "name": "Solid",
-            "elements": []
-          }
-        }
+        "fillInside": false
       },
       {
         "id": "1fe43a4e-15bb-4a5b-81f7-9dd50c6a982d",
@@ -108,22 +108,6 @@
             }
           }
         ],
-        "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": true,
-        "type": "rows",
-        "rows": 25,
-        "rowHeightMm": 10,
-        "showTop": true,
-        "showBottom": false,
-        "showCheckboxes": false,
-        "checkboxOffsetMm": 5,
-        "checkboxSide": "start",
-        "checkboxColor": "#111318",
-        "checkboxBorderMm": 0.5,
-        "checkboxShape": "square",
         "strokeDefaults": {
           "thickness": 0.5,
           "gap": 1,
@@ -138,7 +122,68 @@
               }
             ]
           }
-        }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "0bda09a4-99c2-4be4-8663-3c05754a070a",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "type": "rows",
+        "rows": 26,
+        "rowHeightMm": 10,
+        "showTop": true,
+        "showBottom": false,
+        "showCheckboxes": false,
+        "checkboxOffsetMm": 5,
+        "checkboxSide": "start",
+        "checkboxColor": "#111318",
+        "checkboxBorderMm": 0.5,
+        "checkboxShape": "square"
+      },
+      {
+        "id": "fb13d9e7-ed11-4ae9-8d29-2ec43c639d45",
+        "type": "line",
+        "name": "Line 5",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "top",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.5,
+            "color": "#7f7f7f",
+            "pattern": {
+              "id": "solid",
+              "name": "Solid",
+              "elements": []
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#7f7f7f",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "1fe43a4e-15bb-4a5b-81f7-9dd50c6a982d",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "orientation": "horizontal",
+        "span": true,
+        "lengthMm": 100
       },
       {
         "id": "c2e98764-afe2-4c99-b31c-5fb1bea04e69",
@@ -175,15 +220,6 @@
             }
           }
         ],
-        "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": false,
-        "type": "line",
-        "orientation": "vertical",
-        "span": true,
-        "lengthMm": 100,
         "strokeDefaults": {
           "thickness": 0.25,
           "gap": 0.75,
@@ -193,14 +229,23 @@
             "name": "Solid",
             "elements": []
           }
-        }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "0bda09a4-99c2-4be4-8663-3c05754a070a",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "type": "line",
+        "orientation": "vertical",
+        "span": true,
+        "lengthMm": 100
       },
       {
         "id": "0fc203be-d62f-4bd0-907e-43f985c765c6",
-        "name": "Text 4",
+        "name": "Index",
         "visible": true,
         "margin": {
-          "top": 7.5,
+          "top": 3,
           "right": 0,
           "bottom": 0,
           "left": 25.5
@@ -215,6 +260,16 @@
             "color": "#111318"
           }
         ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#111318",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
         "strokeAlignment": "middle",
         "parentId": "page",
         "reference": "margin",
@@ -227,17 +282,7 @@
         "fontWeight": 400,
         "color": "#7f7f7f",
         "baseline": "alphabetic",
-        "fillColor": null,
-        "strokeDefaults": {
-          "thickness": 0.5,
-          "gap": 1,
-          "color": "#111318",
-          "pattern": {
-            "id": "solid",
-            "name": "Solid",
-            "elements": []
-          }
-        }
+        "fillColor": null
       }
     ],
     "patterns": [
@@ -279,6 +324,16 @@
           {
             "kind": "dot",
             "gapMm": 1
+          }
+        ]
+      },
+      {
+        "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+        "name": "Dotted Copy",
+        "elements": [
+          {
+            "kind": "dot",
+            "gapMm": 0.5
           }
         ]
       }
