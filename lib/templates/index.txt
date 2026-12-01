@@ -3,3 +3,4 @@ doted-26-rules-date_field-index_column.psft
 dash-26-rules-date_field-index_column.psft
 task-list.psft
 index-page.psft
+graph-8x8-grid-lines.psft

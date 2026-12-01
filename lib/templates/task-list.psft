@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Task List",
-  "savedAt": "2026-11-30T17:55:49.259Z",
+  "savedAt": "2026-12-01T18:02:04.503Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 14,
-    "savedAt": "2026-11-30T17:55:49.259Z",
+    "version": 15,
+    "savedAt": "2026-12-01T18:02:04.503Z",
     "page": {
       "id": "page",
       "type": "page",
@@ -23,64 +23,7 @@
     "layers": [
       {
         "id": "0bda09a4-99c2-4be4-8663-3c05754a070a",
-        "name": "Rectangle 1",
-        "visible": true,
-        "margin": {
-          "top": 0,
-          "right": 0,
-          "bottom": 0,
-          "left": 0
-        },
-        "horizontalAlign": "center",
-        "verticalAlign": "top",
-        "offsetX": 0,
-        "offsetY": 0,
-        "strokes": [
-          {
-            "thickness": 0.5,
-            "color": "#7f7f7f",
-            "pattern": {
-              "id": "solid",
-              "name": "Solid",
-              "elements": []
-            }
-          }
-        ],
-        "strokeDefaults": {
-          "thickness": 0.5,
-          "gap": 1,
-          "color": "#7f7f7f",
-          "pattern": {
-            "id": "solid",
-            "name": "Solid",
-            "elements": []
-          }
-        },
-        "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": true,
-        "type": "rectangle",
-        "widthMm": 100,
-        "heightMm": 272,
-        "spanWidth": true,
-        "spanHeight": true,
-        "roundedTogether": true,
-        "cornerRadiusMm": 2,
-        "corners": {
-          "topLeft": 0,
-          "topRight": 0,
-          "bottomRight": 0,
-          "bottomLeft": 0
-        },
-        "fillColor": null,
-        "showBorder": true,
-        "fillInside": false
-      },
-      {
-        "id": "1fe43a4e-15bb-4a5b-81f7-9dd50c6a982d",
-        "name": "Rows 2",
+        "name": "Page Border",
         "visible": true,
         "margin": {
           "top": 0,
@@ -97,14 +40,9 @@
             "thickness": 0.5,
             "color": "#8f8f8f",
             "pattern": {
-              "id": "dotted",
-              "name": "Dotted",
-              "elements": [
-                {
-                  "kind": "dot",
-                  "gapMm": 1.25
-                }
-              ]
+              "id": "solid",
+              "name": "Solid",
+              "elements": []
             }
           }
         ],
@@ -113,19 +51,81 @@
           "gap": 1,
           "color": "#8f8f8f",
           "pattern": {
-            "id": "dotted",
-            "name": "Dotted",
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "page",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "type": "rectangle",
+        "widthMm": 100,
+        "heightMm": 50,
+        "spanWidth": true,
+        "spanHeight": true,
+        "roundedTogether": true,
+        "cornerRadiusMm": 2,
+        "corners": {
+          "topLeft": 0,
+          "topRight": 0,
+          "bottomRight": 0,
+          "bottomLeft": 0
+        },
+        "fillColor": null,
+        "showBorder": true,
+        "fillInside": false
+      },
+      {
+        "id": "d0171bd6-bd2a-4368-946a-a97f87eb0839",
+        "name": "Horizontal Solid Rules",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "bottom",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.25,
+            "color": "#afafaf",
+            "pattern": {
+              "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+              "name": "Dotted Copy",
+              "elements": [
+                {
+                  "kind": "dot",
+                  "gapMm": 0.5
+                }
+              ]
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.25,
+          "gap": 1,
+          "color": "#afafaf",
+          "pattern": {
+            "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+            "name": "Dotted Copy",
             "elements": [
               {
                 "kind": "dot",
-                "gapMm": 1.25
+                "gapMm": 0.5
               }
             ]
           }
         },
         "strokeAlignment": "middle",
         "parentId": "0bda09a4-99c2-4be4-8663-3c05754a070a",
-        "reference": "content",
+        "reference": "margin",
         "bleedMm": 0.5,
         "canContainLayers": true,
         "type": "rows",
@@ -134,15 +134,15 @@
         "showTop": false,
         "showBottom": false,
         "showCheckboxes": true,
-        "checkboxOffsetMm": 8,
+        "checkboxOffsetMm": 11.5,
         "checkboxSide": "start",
-        "checkboxColor": "#7f7f7f",
-        "checkboxBorderMm": 0.5,
+        "checkboxColor": "#8f8f8f",
+        "checkboxBorderMm": 0.25,
         "checkboxShape": "square"
       },
       {
-        "id": "dc777f2c-b4ae-4e9d-ba68-66e784de1db6",
-        "name": "Line 5",
+        "id": "b532832f-d580-4ddd-b7ab-1d017b7c2e71",
+        "name": "Top Thick Rule",
         "visible": true,
         "margin": {
           "top": 0,
@@ -157,7 +157,7 @@
         "strokes": [
           {
             "thickness": 0.5,
-            "color": "#7f7f7f",
+            "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
@@ -168,7 +168,7 @@
         "strokeDefaults": {
           "thickness": 0.5,
           "gap": 1,
-          "color": "#7f7f7f",
+          "color": "#8f8f8f",
           "pattern": {
             "id": "solid",
             "name": "Solid",
@@ -176,7 +176,7 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "1fe43a4e-15bb-4a5b-81f7-9dd50c6a982d",
+        "parentId": "d0171bd6-bd2a-4368-946a-a97f87eb0839",
         "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": false,
@@ -186,23 +186,23 @@
         "lengthMm": 100
       },
       {
-        "id": "c2e98764-afe2-4c99-b31c-5fb1bea04e69",
-        "name": "Line 3",
+        "id": "c0f33ebf-8364-442b-bbd4-7c2e8153ee7a",
+        "name": "Index Column Divider",
         "visible": true,
         "margin": {
           "top": 0,
           "right": 0,
           "bottom": 0,
-          "left": 20
+          "left": 19.5
         },
         "horizontalAlign": "left",
-        "verticalAlign": "middle",
+        "verticalAlign": "top",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [
           {
             "thickness": 0.25,
-            "color": "#7f7f7f",
+            "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
@@ -211,19 +211,19 @@
           },
           {
             "thickness": 0.25,
-            "color": "#7f7f7f",
+            "gap": 0.5,
+            "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
               "elements": []
-            },
-            "gap": 0.5
+            }
           }
         ],
         "strokeDefaults": {
           "thickness": 0.25,
           "gap": 0.5,
-          "color": "#7f7f7f",
+          "color": "#8f8f8f",
           "pattern": {
             "id": "solid",
             "name": "Solid",
@@ -232,7 +232,7 @@
         },
         "strokeAlignment": "middle",
         "parentId": "0bda09a4-99c2-4be4-8663-3c05754a070a",
-        "reference": "margin",
+        "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": false,
         "type": "line",
@@ -280,9 +280,11 @@
         "fontFamily": "Arial",
         "fontSizeMm": 8,
         "fontWeight": 400,
-        "color": "#7f7f7f",
+        "color": "#8f8f8f",
         "baseline": "alphabetic",
-        "fillColor": null
+        "fillColor": null,
+        "wrapText": false,
+        "textAlign": "left"
       }
     ],
     "patterns": [
@@ -336,11 +338,37 @@
             "gapMm": 0.5
           }
         ]
+      },
+      {
+        "id": "192559f3-d727-4e80-91df-80243f60b1f6",
+        "name": "test",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 2,
+            "gapMm": 1
+          },
+          {
+            "kind": "dot",
+            "gapMm": 1
+          }
+        ]
+      },
+      {
+        "id": "b5f14764-bafc-4995-88c0-1e7329b62274",
+        "name": "Portable Dash",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 3,
+            "gapMm": 2
+          }
+        ]
       }
     ],
     "colors": [
-      "#7f7f7f",
-      "#8f8f8f"
+      "#8f8f8f",
+      "#afafaf"
     ]
   }
 }
