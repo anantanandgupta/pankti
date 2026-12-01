@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Dash Rules - Index Column - Date Field",
-  "savedAt": "2026-11-29T16:29:50.067Z",
+  "savedAt": "2026-12-01T12:12:48.925Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 14,
-    "savedAt": "2026-11-29T16:29:50.067Z",
+    "version": 15,
+    "savedAt": "2026-12-01T12:12:48.925Z",
     "page": {
       "id": "page",
       "type": "page",
@@ -14,7 +14,7 @@
       "margin": {
         "top": 10,
         "right": 5,
-        "bottom": 15,
+        "bottom": 10,
         "left": 5
       },
       "bleedMm": 0.5,
@@ -38,7 +38,7 @@
         "strokes": [
           {
             "thickness": 0.25,
-            "color": "#939393",
+            "color": "#afafaf",
             "pattern": {
               "id": "dashed",
               "name": "Dashed",
@@ -52,6 +52,22 @@
             }
           }
         ],
+        "strokeDefaults": {
+          "thickness": 0.25,
+          "gap": 1,
+          "color": "#afafaf",
+          "pattern": {
+            "id": "dashed",
+            "name": "Dashed",
+            "elements": [
+              {
+                "kind": "dash",
+                "lengthMm": 2,
+                "gapMm": 1
+              }
+            ]
+          }
+        },
         "strokeAlignment": "middle",
         "parentId": "page",
         "reference": "margin",
@@ -67,42 +83,26 @@
         "checkboxSide": "start",
         "checkboxColor": "#111318",
         "checkboxBorderMm": 0.5,
-        "checkboxShape": "square",
-        "strokeDefaults": {
-          "thickness": 0.25,
-          "gap": 1,
-          "color": "#939393",
-          "pattern": {
-            "id": "dashed",
-            "name": "Dashed",
-            "elements": [
-              {
-                "kind": "dash",
-                "lengthMm": 2,
-                "gapMm": 1
-              }
-            ]
-          }
-        }
+        "checkboxShape": "square"
       },
       {
         "id": "027dbd0c-a15e-4d39-b029-adffd2cbc32c",
         "name": "Index Column Divider",
         "visible": true,
         "margin": {
-          "top": 11,
+          "top": 0,
           "right": 0,
           "bottom": 0,
-          "left": 20
+          "left": 19.5
         },
         "horizontalAlign": "left",
-        "verticalAlign": "middle",
+        "verticalAlign": "top",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [
           {
             "thickness": 0.25,
-            "color": "#5f5f5f",
+            "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
@@ -111,41 +111,41 @@
           },
           {
             "thickness": 0.25,
-            "gap": 0.5,
-            "color": "#5f5f5f",
+            "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
               "elements": []
-            }
+            },
+            "gap": 0.5
           }
         ],
-        "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": false,
-        "type": "line",
-        "orientation": "vertical",
-        "span": true,
-        "lengthMm": 100,
         "strokeDefaults": {
           "thickness": 0.25,
           "gap": 0.5,
-          "color": "#5f5f5f",
+          "color": "#8f8f8f",
           "pattern": {
             "id": "solid",
             "name": "Solid",
             "elements": []
           }
-        }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "type": "line",
+        "orientation": "vertical",
+        "span": true,
+        "lengthMm": 100
       },
       {
         "id": "5884e6cd-4897-4b52-b2da-b65cc3ccaf36",
         "name": "Top Thick Rule",
         "visible": true,
         "margin": {
-          "top": 11,
+          "top": 0,
           "right": 0,
           "bottom": 0,
           "left": 0
@@ -156,8 +156,8 @@
         "offsetY": 0,
         "strokes": [
           {
-            "thickness": 0.75,
-            "color": "#5f5f5f",
+            "thickness": 0.5,
+            "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
@@ -165,32 +165,32 @@
             }
           }
         ],
-        "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": false,
-        "type": "line",
-        "orientation": "horizontal",
-        "span": true,
-        "lengthMm": 100,
         "strokeDefaults": {
-          "thickness": 0.75,
+          "thickness": 0.5,
           "gap": 1,
-          "color": "#5f5f5f",
+          "color": "#8f8f8f",
           "pattern": {
             "id": "solid",
             "name": "Solid",
             "elements": []
           }
-        }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "type": "line",
+        "orientation": "horizontal",
+        "span": true,
+        "lengthMm": 100
       },
       {
-        "id": "e6ba5861-938c-4476-a7bc-f818d6890eb6",
-        "name": "Date Field",
+        "id": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
+        "name": "Date Box",
         "visible": true,
         "margin": {
-          "top": 4,
+          "top": 0,
           "right": 5,
           "bottom": 0,
           "left": 0
@@ -202,51 +202,7 @@
         "strokes": [
           {
             "thickness": 0.5,
-            "color": "#111318"
-          }
-        ],
-        "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": false,
-        "type": "text",
-        "text": "Date: ___/___/________",
-        "fontFamily": "Verdana",
-        "fontSizeMm": 3.5,
-        "fontWeight": 400,
-        "color": "#5f5f5f",
-        "baseline": "alphabetic",
-        "fillColor": null,
-        "strokeDefaults": {
-          "thickness": 0.5,
-          "gap": 1,
-          "color": "#111318",
-          "pattern": {
-            "id": "solid",
-            "name": "Solid",
-            "elements": []
-          }
-        }
-      },
-      {
-        "id": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
-        "name": "Date Box",
-        "visible": false,
-        "margin": {
-          "top": 0,
-          "right": 0,
-          "bottom": 0,
-          "left": 0
-        },
-        "horizontalAlign": "right",
-        "verticalAlign": "top",
-        "offsetX": 0,
-        "offsetY": 0,
-        "strokes": [
-          {
-            "thickness": 0.5,
-            "color": "#5f5f5f",
+            "color": "#8f8f8f",
             "pattern": {
               "id": "solid",
               "name": "Solid",
@@ -254,7 +210,17 @@
             }
           }
         ],
-        "strokeAlignment": "middle",
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#8f8f8f",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "start",
         "parentId": "page",
         "reference": "margin",
         "bleedMm": 0.5,
@@ -274,17 +240,53 @@
         },
         "fillColor": null,
         "showBorder": true,
-        "fillInside": false,
+        "fillInside": false
+      },
+      {
+        "id": "e6ba5861-938c-4476-a7bc-f818d6890eb6",
+        "name": "Date Field",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 2,
+          "bottom": 1,
+          "left": 0
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "bottom",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.5,
+            "color": "#111318"
+          }
+        ],
         "strokeDefaults": {
           "thickness": 0.5,
           "gap": 1,
-          "color": "#5f5f5f",
+          "color": "#111318",
           "pattern": {
             "id": "solid",
             "name": "Solid",
             "elements": []
           }
-        }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "76d584f2-d64d-4d41-a8fb-0f0d60dfac1b",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "type": "text",
+        "text": "Date: ___/___/________",
+        "fontFamily": "Verdana",
+        "fontSizeMm": 3.5,
+        "fontWeight": 400,
+        "color": "#8f8f8f",
+        "baseline": "alphabetic",
+        "fillColor": null,
+        "wrapText": false,
+        "textAlign": "left"
       }
     ],
     "patterns": [
@@ -328,11 +330,21 @@
             "gapMm": 1
           }
         ]
+      },
+      {
+        "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+        "name": "Dotted Copy",
+        "elements": [
+          {
+            "kind": "dot",
+            "gapMm": 0.5
+          }
+        ]
       }
     ],
     "colors": [
-      "#939393",
-      "#5f5f5f"
+      "#afafaf",
+      "#8f8f8f"
     ]
   }
 }
