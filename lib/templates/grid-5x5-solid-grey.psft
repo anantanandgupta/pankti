@@ -1,0 +1,451 @@
+{
+  "format": "pankti-stationary-foundry-template",
+  "version": 1,
+  "name": "Grid - 5x5 - Solid Grey",
+  "savedAt": "2026-12-02T18:43:54.298Z",
+  "document": {
+    "format": "pankti-stationary-foundry",
+    "version": 16,
+    "savedAt": "2026-12-02T18:43:54.297Z",
+    "page": {
+      "id": "page",
+      "type": "page",
+      "orientation": "portrait",
+      "margin": {
+        "top": 10,
+        "right": 5,
+        "bottom": 10,
+        "left": 5
+      },
+      "bleedMm": 0.5,
+      "nudgeMm": 0.25,
+      "canContainLayers": true
+    },
+    "layers": [
+      {
+        "id": "8bee938e-840f-42b4-8a24-90bc263082da",
+        "type": "rows",
+        "name": "Horizontal Rules",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "top",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.25,
+            "color": "#afafaf",
+            "pattern": {
+              "id": "solid",
+              "name": "Solid",
+              "elements": []
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.25,
+          "gap": 1,
+          "color": "#afafaf",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "page",
+        "reference": "margin",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "rows": 55,
+        "rowHeightMm": 5,
+        "showTop": true,
+        "showBottom": true,
+        "showCheckboxes": false,
+        "checkboxOffsetMm": 5,
+        "checkboxSide": "start",
+        "checkboxColor": "#111318",
+        "checkboxBorderMm": 0.5,
+        "checkboxShape": "square"
+      },
+      {
+        "id": "18ef9fc1-3af0-4422-8d5e-a7874987f701",
+        "name": "Vertical Rules",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.25,
+            "color": "#afafaf",
+            "pattern": {
+              "id": "solid",
+              "name": "Solid",
+              "elements": []
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.25,
+          "gap": 1,
+          "color": "#afafaf",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "showCheckboxes": false,
+        "checkboxOffsetMm": 5,
+        "checkboxSide": "start",
+        "checkboxColor": "#111318",
+        "checkboxBorderMm": 0.5,
+        "checkboxShape": "square",
+        "parentId": "8bee938e-840f-42b4-8a24-90bc263082da",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "type": "columns",
+        "columns": 40,
+        "columnWidthMm": 5,
+        "showLeft": true,
+        "showRight": true
+      },
+      {
+        "id": "ea8a8bea-403b-46c1-93e4-40393c70a78d",
+        "name": "Info Box",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 4,
+          "bottom": 4,
+          "left": 0
+        },
+        "horizontalAlign": "right",
+        "verticalAlign": "bottom",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.5,
+            "color": "#8f8f8f",
+            "pattern": {
+              "id": "solid",
+              "name": "Solid",
+              "elements": []
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#8f8f8f",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "8bee938e-840f-42b4-8a24-90bc263082da",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "type": "rectangle",
+        "widthMm": 70,
+        "heightMm": 12,
+        "spanWidth": false,
+        "spanHeight": false,
+        "roundedTogether": true,
+        "cornerRadiusMm": 1,
+        "corners": {
+          "topLeft": 0,
+          "topRight": 0,
+          "bottomRight": 0,
+          "bottomLeft": 0
+        },
+        "fillColor": "#ffffff",
+        "showBorder": true,
+        "fillInside": false
+      },
+      {
+        "id": "ee6f2862-e19d-4a30-b357-d5375730ab07",
+        "name": "Info Line",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 4,
+          "bottom": 2,
+          "left": 4
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "bottom",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.25,
+            "color": "#8f8f8f",
+            "pattern": {
+              "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+              "name": "Dotted Copy",
+              "elements": [
+                {
+                  "kind": "dot",
+                  "gapMm": 0.5
+                }
+              ]
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.25,
+          "gap": 1,
+          "color": "#8f8f8f",
+          "pattern": {
+            "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+            "name": "Dotted Copy",
+            "elements": [
+              {
+                "kind": "dot",
+                "gapMm": 0.5
+              }
+            ]
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "ea8a8bea-403b-46c1-93e4-40393c70a78d",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "type": "line",
+        "orientation": "horizontal",
+        "span": true,
+        "lengthMm": 100
+      },
+      {
+        "id": "3b40e965-a387-4ea1-8c60-237188594fca",
+        "type": "rectangle",
+        "name": "Grid Info Box",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 2.5
+        },
+        "horizontalAlign": "left",
+        "verticalAlign": "bottom",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.25,
+            "color": "#afafaf",
+            "pattern": {
+              "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+              "name": "Dotted Copy",
+              "elements": [
+                {
+                  "kind": "dot",
+                  "gapMm": 0.75
+                }
+              ]
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.25,
+          "gap": 1,
+          "color": "#afafaf",
+          "pattern": {
+            "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+            "name": "Dotted Copy",
+            "elements": [
+              {
+                "kind": "dot",
+                "gapMm": 0.75
+              }
+            ]
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "8bee938e-840f-42b4-8a24-90bc263082da",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "widthMm": 40,
+        "heightMm": 5,
+        "spanWidth": false,
+        "spanHeight": false,
+        "roundedTogether": true,
+        "cornerRadiusMm": 0,
+        "corners": {
+          "topLeft": 0,
+          "topRight": 0,
+          "bottomRight": 0,
+          "bottomLeft": 0
+        },
+        "fillColor": "#ffffff",
+        "showBorder": true,
+        "fillInside": false
+      },
+      {
+        "id": "0fd6eaae-9616-4e2c-8bae-28abfc1e49d4",
+        "type": "text",
+        "name": "Grid Info",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.5,
+            "color": "#111318"
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#111318",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "3b40e965-a387-4ea1-8c60-237188594fca",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "text": "Grid Size: 5 x 5",
+        "fontFamily": "Verdana",
+        "fontSizeMm": 3,
+        "fontWeight": 400,
+        "color": "#afafaf",
+        "baseline": "alphabetic",
+        "fillColor": null,
+        "wrapText": true,
+        "textAlign": "center"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "solid",
+        "name": "Solid",
+        "elements": []
+      },
+      {
+        "id": "dotted",
+        "name": "Dotted",
+        "elements": [
+          {
+            "kind": "dot",
+            "gapMm": 1.25
+          }
+        ]
+      },
+      {
+        "id": "dashed",
+        "name": "Dashed",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 2,
+            "gapMm": 1
+          }
+        ]
+      },
+      {
+        "id": "dash-dot",
+        "name": "Dash Dot",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 3,
+            "gapMm": 1
+          },
+          {
+            "kind": "dot",
+            "gapMm": 1
+          }
+        ]
+      },
+      {
+        "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
+        "name": "Dotted Copy",
+        "elements": [
+          {
+            "kind": "dot",
+            "gapMm": 0.75
+          }
+        ]
+      },
+      {
+        "id": "192559f3-d727-4e80-91df-80243f60b1f6",
+        "name": "test",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 2,
+            "gapMm": 1
+          },
+          {
+            "kind": "dot",
+            "gapMm": 1
+          }
+        ]
+      },
+      {
+        "id": "b5f14764-bafc-4995-88c0-1e7329b62274",
+        "name": "Portable Dash",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 3,
+            "gapMm": 2
+          }
+        ]
+      },
+      {
+        "id": "9b8afb16-a6ce-4675-baef-454168c7aecb",
+        "name": "Portable Dash Copy",
+        "elements": [
+          {
+            "kind": "dash",
+            "lengthMm": 3.5,
+            "gapMm": 0.5
+          }
+        ]
+      }
+    ],
+    "colors": [
+      "#afafaf",
+      "#ffffff",
+      "#8f8f8f"
+    ]
+  }
+}
