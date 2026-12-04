@@ -285,6 +285,54 @@
         "fillColor": null,
         "wrapText": false,
         "textAlign": "left"
+      },
+      {
+        "id": "dcbe8983-e910-4bc0-893e-9bf7bdc729e3",
+        "name": "Pankti",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "left",
+        "verticalAlign": "bottom",
+        "offsetX": 14,
+        "offsetY": -1.75,
+        "strokes": [
+          {
+            "thickness": 0.5,
+            "color": "#111318"
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#111318",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "fa14bf5d-2bad-4e22-95d0-b8ec72cac52b",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": false,
+        "drawContentAboveChildren": false,
+        "type": "text",
+        "text": "Pankti (10mm)",
+        "fontFamily": "Verdana",
+        "fontSizeMm": 3.5,
+        "fontWeight": 400,
+        "color": "#afafaf",
+        "baseline": "alphabetic",
+        "fillColor": "#ffffff",
+        "wrapText": true,
+        "textAlign": "left",
+        "rotation": "left"
       }
     ],
     "patterns": [

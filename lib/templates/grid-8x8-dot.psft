@@ -182,85 +182,17 @@
         "lengthMm": 100
       },
       {
-        "id": "a4d048be-9642-436f-92dd-4f34a47bf86c",
-        "type": "rectangle",
-        "name": "Grid Info Box",
+        "id": "a7dedcae-c9b3-4160-9259-22a0f9871d98",
+        "name": "Pankti",
         "visible": true,
         "margin": {
           "top": 0,
           "right": 0,
-          "bottom": 0,
-          "left": 2.5
+          "bottom": 2,
+          "left": 2
         },
         "horizontalAlign": "left",
         "verticalAlign": "bottom",
-        "offsetX": 0,
-        "offsetY": 0,
-        "strokes": [
-          {
-            "thickness": 0.25,
-            "color": "#afafaf",
-            "pattern": {
-              "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-              "name": "Dotted Copy",
-              "elements": [
-                {
-                  "kind": "dot",
-                  "gapMm": 0.75
-                }
-              ]
-            }
-          }
-        ],
-        "strokeDefaults": {
-          "thickness": 0.25,
-          "gap": 1,
-          "color": "#afafaf",
-          "pattern": {
-            "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-            "name": "Dotted Copy",
-            "elements": [
-              {
-                "kind": "dot",
-                "gapMm": 0.75
-              }
-            ]
-          }
-        },
-        "strokeAlignment": "middle",
-        "parentId": "3ae7e44f-56e0-4d27-bf58-db6fe8b4c378",
-        "reference": "content",
-        "bleedMm": 0.5,
-        "canContainLayers": true,
-        "widthMm": 40,
-        "heightMm": 5,
-        "spanWidth": false,
-        "spanHeight": false,
-        "roundedTogether": true,
-        "cornerRadiusMm": 0,
-        "corners": {
-          "topLeft": 0,
-          "topRight": 0,
-          "bottomRight": 0,
-          "bottomLeft": 0
-        },
-        "fillColor": "#ffffff",
-        "showBorder": true,
-        "fillInside": false
-      },
-      {
-        "id": "9513c5d1-0e6c-4a8b-818c-44e3d4ef4bf8",
-        "type": "text",
-        "name": "Grid Info",
-        "visible": true,
-        "margin": {
-          "top": 0,
-          "right": 0,
-          "bottom": 0,
-          "left": 0
-        },
-        "horizontalAlign": "center",
-        "verticalAlign": "middle",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [
@@ -280,19 +212,22 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "a4d048be-9642-436f-92dd-4f34a47bf86c",
+        "parentId": "3ae7e44f-56e0-4d27-bf58-db6fe8b4c378",
         "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": false,
-        "text": "Grid Size: 8 x 8",
+        "drawContentAboveChildren": false,
+        "type": "text",
+        "text": "Pankti (8mm x 8mm)",
         "fontFamily": "Verdana",
-        "fontSizeMm": 3,
+        "fontSizeMm": 3.5,
         "fontWeight": 400,
         "color": "#afafaf",
         "baseline": "alphabetic",
-        "fillColor": null,
+        "fillColor": "#ffffff",
         "wrapText": true,
-        "textAlign": "center"
+        "textAlign": "left",
+        "rotation": "right"
       }
     ],
     "patterns": [
