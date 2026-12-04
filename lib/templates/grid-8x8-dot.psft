@@ -2,11 +2,11 @@
   "format": "pankti-stationary-foundry-template",
   "version": 1,
   "name": "Grid - 8x8 - Dot",
-  "savedAt": "2026-12-02T19:05:38.154Z",
+  "savedAt": "2026-12-04T16:25:33.572Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 16,
-    "savedAt": "2026-12-02T19:05:38.154Z",
+    "version": 18,
+    "savedAt": "2026-12-04T16:25:33.572Z",
     "page": {
       "id": "page",
       "type": "page",
@@ -23,9 +23,9 @@
     },
     "layers": [
       {
-        "id": "3ae7e44f-56e0-4d27-bf58-db6fe8b4c378",
+        "id": "5841a305-26fb-4901-ad05-191af91f83c1",
         "type": "grid",
-        "name": "Grid 5",
+        "name": "Grid Dot",
         "visible": true,
         "margin": {
           "top": 0,
@@ -58,19 +58,20 @@
         "reference": "margin",
         "bleedMm": 0.5,
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "rows": 34,
         "columns": 25,
         "rowSpacingMm": 8,
         "columnSpacingMm": 8,
         "dotSizeMm": 0.35,
-        "dotColor": "#8f8f8f",
-        "showFirstRow": true,
-        "showLastRow": true,
-        "showFirstColumn": true,
-        "showLastColumn": true
+        "dotColor": "#afafaf",
+        "showFirstRow": false,
+        "showLastRow": false,
+        "showFirstColumn": false,
+        "showLastColumn": false
       },
       {
-        "id": "97960b21-7de2-4e0f-8302-d6d9cfdfdd97",
+        "id": "ea8a8bea-403b-46c1-93e4-40393c70a78d",
         "name": "Info Box",
         "visible": true,
         "margin": {
@@ -105,10 +106,11 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "3ae7e44f-56e0-4d27-bf58-db6fe8b4c378",
+        "parentId": "5841a305-26fb-4901-ad05-191af91f83c1",
         "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "rectangle",
         "widthMm": 70,
         "heightMm": 12,
@@ -124,10 +126,12 @@
         },
         "fillColor": "#ffffff",
         "showBorder": true,
-        "fillInside": false
+        "fillInside": false,
+        "borderBehindChildren": true,
+        "fillBehindChildren": true
       },
       {
-        "id": "2ffb48f0-bc64-4aad-9100-16e6570b1916",
+        "id": "ee6f2862-e19d-4a30-b357-d5375730ab07",
         "name": "Info Line",
         "visible": true,
         "margin": {
@@ -172,17 +176,18 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "97960b21-7de2-4e0f-8302-d6d9cfdfdd97",
+        "parentId": "ea8a8bea-403b-46c1-93e4-40393c70a78d",
         "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": false,
+        "drawContentAboveChildren": false,
         "type": "line",
         "orientation": "horizontal",
         "span": true,
         "lengthMm": 100
       },
       {
-        "id": "a7dedcae-c9b3-4160-9259-22a0f9871d98",
+        "id": "0a15aa73-a796-4437-8d7e-345cd6446ab1",
         "name": "Pankti",
         "visible": true,
         "margin": {
@@ -212,7 +217,7 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "3ae7e44f-56e0-4d27-bf58-db6fe8b4c378",
+        "parentId": "5841a305-26fb-4901-ad05-191af91f83c1",
         "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": false,
@@ -228,6 +233,66 @@
         "wrapText": true,
         "textAlign": "left",
         "rotation": "right"
+      },
+      {
+        "id": "878494c2-f2d0-4545-a366-c2c824b225e2",
+        "type": "rectangle",
+        "name": "Page Border",
+        "visible": true,
+        "margin": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "offsetX": 0,
+        "offsetY": 0,
+        "strokes": [
+          {
+            "thickness": 0.5,
+            "color": "#8f8f8f",
+            "pattern": {
+              "id": "solid",
+              "name": "Solid",
+              "elements": []
+            }
+          }
+        ],
+        "strokeDefaults": {
+          "thickness": 0.5,
+          "gap": 1,
+          "color": "#8f8f8f",
+          "pattern": {
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
+          }
+        },
+        "strokeAlignment": "middle",
+        "parentId": "5841a305-26fb-4901-ad05-191af91f83c1",
+        "reference": "content",
+        "bleedMm": 0.5,
+        "canContainLayers": true,
+        "drawContentAboveChildren": false,
+        "widthMm": 100,
+        "heightMm": 50,
+        "spanWidth": true,
+        "spanHeight": true,
+        "roundedTogether": true,
+        "cornerRadiusMm": 2,
+        "corners": {
+          "topLeft": 0,
+          "topRight": 0,
+          "bottomRight": 0,
+          "bottomLeft": 0
+        },
+        "fillColor": null,
+        "showBorder": true,
+        "fillInside": false,
+        "borderBehindChildren": true,
+        "fillBehindChildren": true
       }
     ],
     "patterns": [
@@ -321,9 +386,9 @@
       }
     ],
     "colors": [
-      "#8f8f8f",
+      "#afafaf",
       "#ffffff",
-      "#afafaf"
+      "#8f8f8f"
     ]
   }
 }

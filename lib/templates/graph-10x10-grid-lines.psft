@@ -1,28 +1,29 @@
 {
   "format": "pankti-stationary-foundry-template",
   "version": 1,
-  "name": "Graph - 4x4 - Grid Lines",
-  "savedAt": "2026-12-01T20:02:36.786Z",
+  "name": "Graph - 10x10 - Grid Lines",
+  "savedAt": "2026-12-04T16:43:49.613Z",
   "document": {
     "format": "pankti-stationary-foundry",
-    "version": 15,
-    "savedAt": "2026-12-01T20:02:36.786Z",
+    "version": 18,
+    "savedAt": "2026-12-04T16:43:49.613Z",
     "page": {
       "id": "page",
       "type": "page",
       "orientation": "portrait",
       "margin": {
         "top": 10,
-        "right": 9,
-        "bottom": 15,
-        "left": 9
+        "right": 5,
+        "bottom": 10,
+        "left": 5
       },
       "bleedMm": 0.5,
+      "nudgeMm": 0.25,
       "canContainLayers": true
     },
     "layers": [
       {
-        "id": "922868dd-1474-49cd-baef-41b7d730d700",
+        "id": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
         "name": "Horizontal Grid Lines",
         "visible": true,
         "margin": {
@@ -31,7 +32,7 @@
           "bottom": 0,
           "left": 0
         },
-        "horizontalAlign": "left",
+        "horizontalAlign": "center",
         "verticalAlign": "top",
         "offsetX": 0,
         "offsetY": 0,
@@ -71,9 +72,10 @@
         "reference": "margin",
         "bleedMm": 0.5,
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "rows",
-        "rows": 34,
-        "rowHeightMm": 8,
+        "rows": 27,
+        "rowHeightMm": 10,
         "showTop": true,
         "showBottom": true,
         "showCheckboxes": false,
@@ -84,69 +86,7 @@
         "checkboxShape": "square"
       },
       {
-        "id": "913522ed-ea83-4637-b3b2-ba0d4be478ee",
-        "name": "Horizontal Grid Lines - Offset",
-        "visible": true,
-        "margin": {
-          "top": 4,
-          "right": 0,
-          "bottom": 0,
-          "left": 0
-        },
-        "horizontalAlign": "left",
-        "verticalAlign": "top",
-        "offsetX": 0,
-        "offsetY": 0,
-        "strokes": [
-          {
-            "thickness": 0.25,
-            "color": "#afafaf",
-            "pattern": {
-              "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-              "name": "Dotted Copy",
-              "elements": [
-                {
-                  "kind": "dot",
-                  "gapMm": 0.75
-                }
-              ]
-            }
-          }
-        ],
-        "strokeDefaults": {
-          "thickness": 0.25,
-          "gap": 1,
-          "color": "#afafaf",
-          "pattern": {
-            "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-            "name": "Dotted Copy",
-            "elements": [
-              {
-                "kind": "dot",
-                "gapMm": 0.75
-              }
-            ]
-          }
-        },
-        "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": true,
-        "type": "rows",
-        "rows": 33,
-        "rowHeightMm": 8,
-        "showTop": true,
-        "showBottom": true,
-        "showCheckboxes": false,
-        "checkboxOffsetMm": 5,
-        "checkboxSide": "start",
-        "checkboxColor": "#111318",
-        "checkboxBorderMm": 0.5,
-        "checkboxShape": "square"
-      },
-      {
-        "id": "3629c2dc-ef7c-48cd-a1fd-6997c71e66f0",
+        "id": "cfc34cfc-56ce-4c09-b6eb-051cec3b809d",
         "name": "Vertical Grid Lines",
         "visible": true,
         "margin": {
@@ -155,8 +95,8 @@
           "bottom": 0,
           "left": 0
         },
-        "horizontalAlign": "left",
-        "verticalAlign": "top",
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [
@@ -191,13 +131,14 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
+        "parentId": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
+        "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "columns",
-        "columns": 24,
-        "columnWidthMm": 8,
+        "columns": 20,
+        "columnWidthMm": 10,
         "showLeft": true,
         "showRight": true,
         "showCheckboxes": false,
@@ -208,69 +149,55 @@
         "checkboxShape": "square"
       },
       {
-        "id": "15c06e83-9f43-4ec5-8c68-0ce4b32080c1",
-        "name": "Vertical Grid Lines - Offset",
+        "id": "e44b1355-11c7-46b0-9ed7-e9f6faea0770",
+        "name": "Pankti",
         "visible": true,
         "margin": {
           "top": 0,
           "right": 0,
-          "bottom": 0,
-          "left": 4
+          "bottom": 2,
+          "left": 2
         },
         "horizontalAlign": "left",
-        "verticalAlign": "top",
+        "verticalAlign": "bottom",
         "offsetX": 0,
         "offsetY": 0,
         "strokes": [
           {
-            "thickness": 0.25,
-            "color": "#afafaf",
-            "pattern": {
-              "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-              "name": "Dotted Copy",
-              "elements": [
-                {
-                  "kind": "dot",
-                  "gapMm": 0.75
-                }
-              ]
-            }
+            "thickness": 0.5,
+            "color": "#111318"
           }
         ],
         "strokeDefaults": {
-          "thickness": 0.25,
+          "thickness": 0.5,
           "gap": 1,
-          "color": "#afafaf",
+          "color": "#111318",
           "pattern": {
-            "id": "f1f18ec7-6566-4644-8e95-e441c9655f8a",
-            "name": "Dotted Copy",
-            "elements": [
-              {
-                "kind": "dot",
-                "gapMm": 0.75
-              }
-            ]
+            "id": "solid",
+            "name": "Solid",
+            "elements": []
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
+        "parentId": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
+        "reference": "content",
         "bleedMm": 0.5,
-        "canContainLayers": true,
-        "type": "columns",
-        "columns": 23,
-        "columnWidthMm": 8,
-        "showLeft": true,
-        "showRight": true,
-        "showCheckboxes": false,
-        "checkboxOffsetMm": 5,
-        "checkboxSide": "start",
-        "checkboxColor": "#111318",
-        "checkboxBorderMm": 0.5,
-        "checkboxShape": "square"
+        "canContainLayers": false,
+        "drawContentAboveChildren": false,
+        "type": "text",
+        "text": "Pankti",
+        "fontFamily": "Verdana",
+        "fontSizeMm": 3.5,
+        "fontWeight": 400,
+        "color": "#afafaf",
+        "baseline": "alphabetic",
+        "fillColor": "#ffffff",
+        "wrapText": true,
+        "textAlign": "left",
+        "rotation": "right"
       },
       {
-        "id": "b53cb3d5-478d-48c0-9e73-65f5d15920fc",
+        "id": "b4491ff9-36ad-4363-b1d9-9e1544a75c06",
         "name": "Grid Dots",
         "visible": true,
         "margin": {
@@ -300,16 +227,17 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "page",
-        "reference": "margin",
+        "parentId": "2a23bb9f-2d00-494f-8b48-c5c73e6096c4",
+        "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "grid",
-        "rows": 34,
-        "columns": 24,
-        "rowSpacingMm": 8,
-        "columnSpacingMm": 8,
-        "dotSizeMm": 0.75,
+        "rows": 27,
+        "columns": 20,
+        "rowSpacingMm": 10,
+        "columnSpacingMm": 10,
+        "dotSizeMm": 0.6,
         "dotColor": "#8f8f8f",
         "showFirstRow": true,
         "showLastRow": true,
@@ -317,54 +245,7 @@
         "showLastColumn": true
       },
       {
-        "id": "d01fa26f-43e2-4a9c-9723-4a7f4ee5ccc9",
-        "name": "Grid Dots - Offset",
-        "visible": true,
-        "margin": {
-          "top": 0,
-          "right": 0,
-          "bottom": 0,
-          "left": 0
-        },
-        "horizontalAlign": "center",
-        "verticalAlign": "middle",
-        "offsetX": 0,
-        "offsetY": 0,
-        "strokes": [
-          {
-            "thickness": 0.5,
-            "color": "#111318"
-          }
-        ],
-        "strokeDefaults": {
-          "thickness": 0.5,
-          "gap": 1,
-          "color": "#111318",
-          "pattern": {
-            "id": "solid",
-            "name": "Solid",
-            "elements": []
-          }
-        },
-        "strokeAlignment": "middle",
-        "parentId": "b53cb3d5-478d-48c0-9e73-65f5d15920fc",
-        "reference": "margin",
-        "bleedMm": 0.5,
-        "canContainLayers": true,
-        "type": "grid",
-        "rows": 35,
-        "columns": 25,
-        "rowSpacingMm": 8,
-        "columnSpacingMm": 8,
-        "dotSizeMm": 0.75,
-        "dotColor": "#8f8f8f",
-        "showFirstRow": true,
-        "showLastRow": true,
-        "showFirstColumn": true,
-        "showLastColumn": true
-      },
-      {
-        "id": "2e7f2449-81c3-4ce9-9522-f4730c74a777",
+        "id": "f02ff1dd-b2b8-41f0-a837-9d62c8d543b1",
         "name": "Info Box",
         "visible": true,
         "margin": {
@@ -399,10 +280,11 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "b53cb3d5-478d-48c0-9e73-65f5d15920fc",
+        "parentId": "b4491ff9-36ad-4363-b1d9-9e1544a75c06",
         "reference": "margin",
         "bleedMm": 0.5,
         "canContainLayers": true,
+        "drawContentAboveChildren": false,
         "type": "rectangle",
         "widthMm": 70,
         "heightMm": 12,
@@ -418,10 +300,12 @@
         },
         "fillColor": "#ffffff",
         "showBorder": true,
-        "fillInside": false
+        "fillInside": false,
+        "borderBehindChildren": true,
+        "fillBehindChildren": true
       },
       {
-        "id": "03da5ffd-e7ca-49ec-a44d-90601a2a47e0",
+        "id": "068225a0-5089-44de-8d28-98f24a90867d",
         "name": "Info Line",
         "visible": true,
         "margin": {
@@ -466,62 +350,15 @@
           }
         },
         "strokeAlignment": "middle",
-        "parentId": "2e7f2449-81c3-4ce9-9522-f4730c74a777",
-        "reference": "content",
-        "bleedMm": 0.5,
-        "canContainLayers": false,
-        "type": "line",
-        "orientation": "horizontal",
-        "span": true,
-        "lengthMm": 100
-      },
-      {
-        "id": "064faa7a-d19a-4423-8e5c-afc6c315c9a0",
-        "name": "Pankti",
-        "visible": true,
-        "margin": {
-          "top": 0,
-          "right": 0,
-          "bottom": 2,
-          "left": 2
-        },
-        "horizontalAlign": "left",
-        "verticalAlign": "bottom",
-        "offsetX": 0,
-        "offsetY": 0,
-        "strokes": [
-          {
-            "thickness": 0.5,
-            "color": "#111318"
-          }
-        ],
-        "strokeDefaults": {
-          "thickness": 0.5,
-          "gap": 1,
-          "color": "#111318",
-          "pattern": {
-            "id": "solid",
-            "name": "Solid",
-            "elements": []
-          }
-        },
-        "strokeAlignment": "middle",
-        "parentId": "b53cb3d5-478d-48c0-9e73-65f5d15920fc",
+        "parentId": "f02ff1dd-b2b8-41f0-a837-9d62c8d543b1",
         "reference": "content",
         "bleedMm": 0.5,
         "canContainLayers": false,
         "drawContentAboveChildren": false,
-        "type": "text",
-        "text": "Pankti",
-        "fontFamily": "Verdana",
-        "fontSizeMm": 3.5,
-        "fontWeight": 400,
-        "color": "#afafaf",
-        "baseline": "alphabetic",
-        "fillColor": "#ffffff",
-        "wrapText": true,
-        "textAlign": "left",
-        "rotation": "right"
+        "type": "line",
+        "orientation": "horizontal",
+        "span": true,
+        "lengthMm": 100
       }
     ],
     "patterns": [
@@ -616,8 +453,8 @@
     ],
     "colors": [
       "#afafaf",
-      "#8f8f8f",
-      "#ffffff"
+      "#ffffff",
+      "#8f8f8f"
     ]
   }
 }
